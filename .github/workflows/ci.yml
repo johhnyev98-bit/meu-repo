@@ -30,5 +30,5 @@ jobs:
         with:
           node-version: 22
       - name: Instalar KathFlix
-        working-directory: kafli
-        run: npm ci
+        working-directory: kathflix
+        run: npm cmi
