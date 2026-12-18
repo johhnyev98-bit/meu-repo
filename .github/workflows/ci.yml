@@ -17,7 +17,7 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      - run: npm exit 1
+      - run: npm test
   e2e:
     name: Testes E2E
     needs: unit
@@ -31,4 +31,4 @@ jobs:
           node-version: 22
       - name: Instalar KathFlix
         working-directory: kathflix
-        run: npm cmi
+        run: npm ci
